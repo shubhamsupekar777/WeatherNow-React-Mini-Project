@@ -1,0 +1,18 @@
+/* App.css */
+.AppContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: center;       /* horizontal center */
+  min-height: 70vh;         /* full screen height */
+  gap: 1rem;                 /* space between components */
+  background-color: #f9f9f9;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
