@@ -1,12 +1,19 @@
-# React + Vite
+WeatherNow is a simple and responsive React-based weather application that allows users to get real-time weather updates by entering their city name. It displays key weather details like temperature, humidity, min/max temperature, weather description, and feels-like temperature using a public weather API (like OpenWeatherMap).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
 
-Currently, two official plugins are available:
+✅ Search any city to get live weather updates
+✅ Displays temperature (°C), humidity, and weather description
+✅ Responsive and modern React UI
+✅ Uses real-time API data (OpenWeather API)
+✅ Fast performance using Vite + React
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+Frontend: React.js, Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Styling: CSS / Tailwind (if used)
+
+API: OpenWeatherMap API
+
+Version Control: Git & GitHub
